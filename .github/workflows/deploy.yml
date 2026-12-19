@@ -33,6 +33,12 @@ jobs:
           git push
       - name: Generate static site
         run: node generator.mjs
+      - name: Ensure Cloudflare Pages project exists
+        run: |
+          curl -s -X POST "https://api.cloudflare.com/client/v4/accounts/${{ secrets.CLOUDFLARE_ACCOUNT_ID }}/pages/projects" \
+            -H "Authorization: Bearer ${{ secrets.CLOUDFLARE_API_TOKEN }}" \
+            -H "Content-Type: application/json" \
+            -d '{"name":"haus-garten-praxis","production_branch":"production"}' || true
       - name: Deploy to Cloudflare Pages
         uses: cloudflare/wrangler-action@v3
         with:
