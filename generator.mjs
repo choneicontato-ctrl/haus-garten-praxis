@@ -6,7 +6,7 @@ const SITE = {
   tagline: 'Unabhängige Ratgeber für Haus, Garten, Balkonkraftwerk & DIY (DE/AT/CH)',
   url: 'https://haus-garten-praxis.pages.dev',
   email: 'chonei.contato@gmail.com',
-  ga4Id: 'G-HAUSGARTEN0',
+  ga4Id: 'G-7LH784QQ0X',
   adsenseId: 'ca-pub-9496112845527598',
   gscMeta: 'ykKJG_ia--MXlgVjE9WdEIVYh3yw3YnrN5ENlqCPX0E',
   bingMeta: '088DE7E39F115B8D192E6809D85F0D91',
